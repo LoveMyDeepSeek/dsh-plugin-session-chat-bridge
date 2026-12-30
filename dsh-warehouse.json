@@ -1,0 +1,18 @@
+{
+  "name": "@xie/session-chat-bridge",
+  "id": "dsh-plugin-session-chat-bridge",
+  "version": "1.0.0",
+  "displayName": "会话聊天桥",
+  "description": "在同一 DSH 进程内的会话之间以请求-响应状态机派发任务，支持自动完成回执、三层防重与只读状态探测。",
+  "features": [
+    "chat_with_target_session 立即返回 pending/requestId，目标 turn/end 自动发送完成回执",
+    "probe_session_request 只读查询请求状态，probe_target_session 只读探测目标会话状态",
+    "三层防重：duplicate-pending、already-pending、target-busy，支持 supersede/cancelRequest",
+    "deliveryMode=queue|steer、agent-message 中继来源与 systemPrompt 协议注入",
+    "asUser=true 需要用户审批"
+  ],
+  "platforms": ["win32", "darwin", "linux"],
+  "architectures": ["x64", "arm64"],
+  "dsh": "^0.4.0-rc.1",
+  "assetPrefix": "xie-session-chat-bridge-"
+}
