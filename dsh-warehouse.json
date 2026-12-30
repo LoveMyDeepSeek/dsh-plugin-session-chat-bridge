@@ -1,7 +1,7 @@
 {
   "name": "@xie/session-chat-bridge",
   "id": "dsh-plugin-session-chat-bridge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "会话聊天桥",
   "description": "在同一 DSH 进程内的会话之间以请求-响应状态机派发任务，支持自动完成回执、三层防重与只读状态探测。",
   "features": [
